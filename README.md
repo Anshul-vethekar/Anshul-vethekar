@@ -10,7 +10,9 @@ I'm a Direct Second Year B.Tech student specializing in **Artificial Intelligenc
 
 - 🎓 B.Tech in Artificial Intelligence & Machine Learning at SIES GST.
 - 🤖 Interested in AI, Machine Learning, NLP and Data Science.
-- 🏆 Two-time hackathon winner with experience in collaborative problem-solving.
+- 🏆 Two-time hackathon winner:
+  - **Codecratz (State-Level Hackathon):** Developed [Campus Security](https://github.com/duckchickfila/campus-security).
+  - **LiveTechIndia Hackathon:** Worked on [AI-Powered Voice Complaint Portal](https://github.com/Anshul-vethekar/AI_Powered_Voice_Complaint_Portal) and [Student Performance Analyzer](https://github.com/Anshul-vethekar/Student_Performance_Analyzer).
 - 💻 Enjoy building AI-powered applications and full-stack projects.
 - 📚 Always learning, experimenting and exploring new technologies.
 
@@ -49,14 +51,14 @@ I'm a Direct Second Year B.Tech student specializing in **Artificial Intelligenc
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| **LedgerX** | Group expense management system with expense splitting, settlements, transaction tracking and audit logging. |
-| **NIRVIKA** | Women’s safety platform focused on emergency assistance and location-based safety features. |
-| **AI-Powered Voice Complaint Portal** | NLP-based complaint classification system supporting multilingual voice-based reporting. |
-| **Anticancer Peptide Analysis** | Machine learning-based analysis and prediction of anticancer peptide properties. |
-| **Campus Security** | Campus incident reporting and management platform. |
-| **Vector Databases** | Exploration of semantic search and vector database concepts through a practical demonstration. |
+| Project | Description | Repository |
+|---|---|---|
+| **NIRVIKA** | Women’s safety platform focused on emergency assistance and location-based safety features. | [View Project](https://github.com/Anshul-vethekar/NIRVIKA) |
+| **AI-Powered Voice Complaint Portal** | NLP-based complaint classification system supporting multilingual voice-based reporting, speech transcription, sentiment analysis and complaint tracking. | [View Project](https://github.com/Anshul-vethekar/NLP_PROJECT) |
+| **Student Performance Analyzer** | Python-based desktop application for managing academic results, analyzing student performance, calculating grades and CGPA, and providing career recommendations. | [View Project](https://github.com/Anshul-vethekar/Student_Performance_Analyzer) |
+| **Generating Anticancer Peptide Sequences Using Seq2Seq2 Modelling and Machine Learning Models** | Research-oriented project combining sequence-to-sequence modelling and machine learning for anticancer peptide sequence generation and analysis. | [View Project](https://github.com/Anshul-vethekar/Anticancer-Peptide-Analysis) |
+| **Campus Security** | Campus incident reporting and management platform designed to support incident tracking and campus safety. | [View Project](https://github.com/duckchickfila/campus-security) |
+| **CampusShare** | Collaborative campus resource-sharing platform that enables students to exchange, rent and share academic resources, with QR-based borrowing and return tracking. | [View Project](https://github.com/smiling143/CampusShare) |
 
 ## 🤝 Collaborative Projects
 
@@ -66,16 +68,11 @@ I'm a Direct Second Year B.Tech student specializing in **Artificial Intelligenc
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Anshul-vethekar&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Anshul-vethekar&layout=compact&theme=github_dark&hide_border=true)
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=Anshul-vethekar&theme=github-dark-blue&hide_border=true)
 
 ## 🌐 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anshul-vethekar)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
 ---
